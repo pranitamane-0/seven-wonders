@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>7 Wonders Gallery</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color: white;
+}
+
+/* NAVBAR */
+nav {
+    background: rgba(0,0,0,0.8);
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00f2fe;
+}
+
+/* TITLE */
+h1 {
+    text-align: center;
+    margin: 20px;
+    font-size: 35px;
+}
+
+/* SECTION TITLE */
+.section-title {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 28px;
+    color: #00f2fe;
+}
+
+/* GALLERY GRID */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    padding: 20px;
+}
+
+/* CARD */
+.card {
+    background: #1c1c1c;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.4s;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #00f2fe;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card p {
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+}<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color: white;
+}
+
+/* NAVBAR */
+nav {
+    background: rgba(0,0,0,0.8);
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(10px);
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    position: relative;
+}
+
+/* Underline hover effect */
+nav a::after {
+    content: '';
+    width: 0;
+    height: 2px;
+    background: #00f2fe;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* TITLE */
+h1 {
+    text-align: center;
+    margin: 20px;
+    font-size: 35px;
+    text-shadow: 0 0 10px #00f2fe;
+}
+
+/* SECTION TITLE */
+.section-title {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 28px;
+    color: #00f2fe;
+}
+
+/* GALLERY GRID */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* CARD STYLE (GLASS EFFECT) */
+.card {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    transition: 0.4s;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+/* IMAGE STYLE */
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+/* HOVER EFFECT */
+.card:hover img {
+    transform: scale(1.2);
+    filter: brightness(0.7);
+}
+
+.card:hover {
+    box-shadow: 0 0 25px #00f2fe;
+}
+
+/* TEXT OVERLAY */
+.card::after {
+    content: "View Image";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    color: white;
+    font-size: 18px;
+    background: rgba(0,0,0,0.6);
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+.card:hover::after {
+    transform: translate(-50%, -50%) scale(1);
+}
+<style>
+
+/* GALLERY GRID */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* IMAGE STYLE */
+.gallery img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    cursor: pointer;
+
+    /* Shadow + smooth */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.6);
+    transition: 0.4s;
+}
+
+/* HOVER EFFECT */
+.gallery img:hover {
+    transform: scale(1.08);
+    filter: brightness(1.2);
+    box-shadow: 0 0 20px #00f2fe;
+}
+
+/* CLICK EFFECT */
+.gallery img:active {
+    transform: scale(0.95);
+}
+
+</style>
+</style>
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<a href="home.html">home</a>
+<a href="wonders.html">wonders</a>
+<a href="gallery.html">gallery</a>
+<a href="contact.html">contact</a>
+</nav>
+
+<h1>🌍 7 Wonders of the World</h1>
+
+<!-- GREAT WALL -->
+<h2 class="section-title">Great Wall of China</h2>
+<div class="gallery">
+<img src="china1.jpg">
+<img src="china2.jpg">
+<img src="china3.jpg">
+<img src="china4.jpg">
+<img src="china5.jpg">
+</div>
+<h2 class="section-title">Taj Mahal</h2>
+<div class="gallery">
+<img src="taj1.jpg">
+<img src="taj2.jpg">
+<img src="taj3.jpg">
+<img src="taj4.jpg">
+<img src="taj5.jpg">
+</div>
+
+<!-- CHRIST -->
+<h2 class="section-title">Christ the Redeemer</h2>
+<div class="gallery">
+<img src="christ1.jpg">
+<img src="christ2.jpg">
+<img src="christ3.jpg">
+<img src="christ4.jpg">
+<img src="christ5.jpg">
+</div>
+
+<!-- MACHU PICCHU -->
+<h2 class="section-title">Machu Picchu</h2>
+<div class="gallery">
+<img src="machu1.jpg">
+<img src="machu2.jpg">
+<img src="machu3.jpg">
+<img src="machu4.jpg">
+<img src="machu5.jpg">
+</div>
+
+<!-- COLOSSEUM -->
+<h2 class="section-title">Colosseum</h2>
+<div class="gallery">
+<img src="rome1.jpg">
+<img src="rome2.jpg">
+<img src="rome3.jpg">
+<img src="rome4.jpg">
+<img src="rome5.jpg">
+</div>
+
+<!-- PETRA -->
+<h2 class="section-title">Petra</h2>
+<div class="gallery">
+<img src="petra1.jpg">
+<img src="petra2.jpg">
+<img src="petra3.jpg">
+<img src="petra4.jpg">
+<img src="petra5.jpg">
+</div>
+
+<!-- CHICHEN ITZA -->
+<h2 class="section-title">Chichen Itza</h2>
+<div class="gallery">
+<img src="chichen1.jpg">
+<img src="chichen2.jpg">
+<img src="chichen3.jpg">
+<img src="chichen4.jpg">
+<img src="chichen5.jpg">
+</div>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>7 Wonders</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&family=Playfair+Display&display=swap" rel="stylesheet">
+
+<style>
+
+/* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+/* BODY GRADIENT BACKGROUND */
+body{
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(120deg, #ff6a00, #ee0979, #00c9ff);
+  background-size: 300% 300%;
+  animation: bgmove 10s infinite;
+  color:white;
+}
+
+/* BACKGROUND ANIMATION */
+@keyframes bgmove{
+  0%{background-position:0%}
+  50%{background-position:100%}
+  100%{background-position:0%}
+}
+
+/* NAVBAR */
+nav{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 40px;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px);
+}
+
+nav h1{
+  font-family: 'Playfair Display', serif;
+  font-size:28px;
+}
+
+nav ul{
+  display:flex;
+  gap:25px;
+  list-style:none;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  font-weight:600;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:yellow;
+}
+
+/* HERO SECTION */
+.hero{
+  height:80vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.hero h2{
+  font-size:55px;
+  font-family: 'Playfair Display', serif;
+}
+
+.hero p{
+  margin-top:10px;
+  font-size:20px;
+}
+
+.hero button{
+  margin-top:20px;
+  padding:12px 30px;
+  border:none;
+  border-radius:30px;
+  background:yellow;
+  color:black;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.hero button:hover{
+  transform:scale(1.1);
+}
+
+/* CARDS */
+.cards{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  padding:50px;
+  flex-wrap:wrap;
+}
+
+.card{
+  width:250px;
+  border-radius:15px;
+  overflow:hidden;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  transition:0.5s;
+}
+
+.card:hover{
+  transform:translateY(-10px) scale(1.05);
+}
+
+/* IMAGE */
+.card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+/* TEXT */
+.card h3{
+  text-align:center;
+  padding:15px;
+  font-size:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h1>🌍 Wonders</h1>
+  <ul>
+    <li><a href="home.html">Home</a></li>
+    <li><a href="wonders.html">wonders</a></li>
+    <li><a href="gallery.html">gallery</a></li>
+    <li><a href="contact.html">contact</a></li>
+     <li><a href="explore.html">explore</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h2>Explore The World Wonders</h2>
+  <p>Beautiful places you must visit</p>
+ 
+  <button onclick="location.href='explore.html'">Explore</button>
+</section>
+
+<!-- CARDS -->
+<section class="cards">
+
+  <div class="card">
+    <img src="taj.jpg">
+    <h3>Taj Mahal</h3>
+  </div>
+
+  <div class="card">
+    <img src="china1.jpg">
+    <h3>Great Wall</h3>
+  </div>
+
+  <div class="card">
+    <img src="rome.jpg">
+    <h3>Colosseum</h3>
+  </div>
+
+<div class="card">
+    <img src="petra.jpg">
+    <h3>petra</h3>
+  </div>
+
+<div class="card">
+    <img src="machu.jpg">
+    <h3>machu-pichu</h3>
+  </div>
+
+<div class="card">
+    <img src="christ.jpg">
+    <h3>christ</h3>
+  </div>
+
+<div class="card">
+    <img src="chichen.jpg">
+    <h3>chichen</h3>
+  </div>
+
+</section>
+
+</body>
+</html>
